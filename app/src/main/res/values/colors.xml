@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1B7F4B</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#BFEBD0</color>
+    <color name="on_primary_container">#00210F</color>
+    <color name="secondary">#4C6A58</color>
+    <color name="secondary_container">#CFE9D8</color>
+    <color name="on_secondary_container">#0A2013</color>
+    <color name="background">#F6FBF6</color>
+    <color name="on_surface">#181D19</color>
+    <color name="surface_variant">#DCE5DC</color>
+    <color name="on_surface_variant">#404943</color>
+    <color name="surface_container">#EAF0EA</color>
+    <color name="surface_container_low">#F0F5F0</color>
+    <color name="surface_container_highest">#E0E6E0</color>
+    <color name="outline">#707971</color>
+    <color name="error">#BA1A1A</color>
+    <color name="cat_reflex">#E65100</color>
+    <color name="cat_diving">#1565C0</color>
+    <color name="cat_positioning">#6A1B9A</color>
+    <color name="cat_one_on_one">#C62828</color>
+    <color name="cat_distribution">#00838F</color>
+    <color name="cat_other">#546E7A</color>
+
+    <color name="result_win">#1B7F4B</color>
+    <color name="result_draw">#6B7570</color>
+    <color name="result_lose">#BA1A1A</color>
+
+    <color name="banner_background">#FFF3CD</color>
+    <color name="banner_text">#664D03</color>
+</resources>

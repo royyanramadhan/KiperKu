@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KiperKu</string>
+    <string name="app_tagline">Your Personal Goalkeeper Journal</string>
+    <string name="home_quick_title">Aksi Cepat</string>
+    <string name="home_trend_title">Tren Save Percentage</string>
+    <string name="home_trend_empty">Grafik muncul setelah ada pertandingan tercatat.</string>
+    <string name="home_training_title">Latihan Terakhir</string>
+    <string name="home_training_empty">Belum ada latihan tercatat.</string>
+    <string name="btn_edit_profile">Edit Profil</string>
+    <string name="edit_profile_title">Edit Profil</string>
+    <string name="label_full_name">Nama lengkap</string>
+    <string name="profile_not_filled">Belum diisi</string>
+    <string name="profile_name_fallback">Kiper</string>
+    <string name="profile_height_value">%1$s cm</string>
+    <string name="profile_weight_value">%1$s kg</string>
+
+    <!-- Autentikasi -->
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Konfirmasi Password</string>
+    <string name="btn_login">Masuk</string>
+    <string name="btn_register">Daftar</string>
+    <string name="link_register">Belum punya akun? Daftar</string>
+    <string name="link_login">Sudah punya akun? Masuk</string>
+    <string name="register_title">Buat Akun Baru</string>
+
+    <!-- Navigasi -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_training">Latihan</string>
+    <string name="nav_match">Pertandingan</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Beranda -->
+    <string name="home_greeting">Halo, %1$s!</string>
+    <string name="home_greeting_fallback">Halo, Kiper!</string>
+    <string name="home_greeting_sub">Berikut ringkasan performa Anda.</string>
+    <string name="home_greeting_sub_fallback">Lengkapi profil Anda di tab Profil.</string>
+    <string name="stat_matches">Total Pertandingan</string>
+    <string name="stat_saves">Total Penyelamatan</string>
+    <string name="stat_conceded">Total Kebobolan</string>
+    <string name="stat_clean_sheet">Total Clean Sheet</string>
+    <string name="stat_save_pct">Save Percentage</string>
+    <string name="home_latest_title">Pertandingan Terakhir</string>
+    <string name="home_latest_empty">Belum ada pertandingan tercatat. Catat pertandingan pertama Anda untuk melihat statistik.</string>
+    <string name="btn_add_match">Tambah Pertandingan</string>
+
+    <!-- Umum -->
+    <string name="error_title">Gagal memuat data</string>
+    <string name="btn_retry">Coba Lagi</string>
+    <string name="offline_banner">Tidak ada koneksi internet. Perubahan akan disinkronkan saat online.</string>
+    <string name="btn_cancel">Batal</string>
+
+    <!-- Pertandingan -->
+    <string name="match_title">Daftar Pertandingan</string>
+    <string name="match_empty_title">Belum ada pertandingan</string>
+    <string name="match_empty_desc">Catat pertandingan pertama Anda dengan menekan tombol Tambah.</string>
+    <string name="match_vs">vs %1$s</string>
+    <string name="match_score">%1$d - %2$d</string>
+    <string name="match_summary">Penyelamatan: %1$d  •  Kebobolan: %2$d</string>
+    <string name="result_win">Menang</string>
+    <string name="result_draw">Seri</string>
+    <string name="result_lose">Kalah</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Hapus</string>
+    <string name="delete_title">Hapus pertandingan?</string>
+    <string name="delete_message">Pertandingan melawan %1$s (%2$s) akan dihapus permanen.</string>
+    <string name="add_match_content_desc">Tambah pertandingan</string>
+
+    <!-- Form pertandingan -->
+    <string name="form_title_add">Tambah Pertandingan</string>
+    <string name="form_title_edit">Edit Pertandingan</string>
+    <string name="hint_opponent">Nama lawan</string>
+    <string name="hint_tournament">Turnamen</string>
+    <string name="hint_date">Tanggal (YYYY-MM-DD)</string>
+    <string name="hint_team_score">Skor tim</string>
+    <string name="hint_opponent_score">Skor lawan</string>
+    <string name="hint_saves">Penyelamatan</string>
+    <string name="hint_goals_conceded">Kebobolan</string>
+    <string name="hint_shots">Tembakan tepat sasaran</string>
+    <string name="hint_notes">Catatan (opsional)</string>
+    <string name="date_picker_title">Pilih tanggal pertandingan</string>
+    <string name="btn_save">Simpan</string>
+    <string name="btn_save_changes">Simpan Perubahan</string>
+    <string name="back_content_desc">Kembali</string>
+
+    <!-- Profil -->
+    <string name="profile_title">Profil Kiper</string>
+    <string name="hint_full_name">Nama lengkap</string>
+    <string name="hint_height">Tinggi badan (cm)</string>
+    <string name="hint_weight">Berat badan (kg)</string>
+    <string name="hint_position">Posisi bermain</string>
+    <string name="label_dominant_foot">Kaki dominan</string>
+    <string name="foot_right">Kanan</string>
+    <string name="foot_left">Kiri</string>
+    <string name="btn_save_profile">Simpan Profil</string>
+    <string name="btn_logout">Logout</string>
+    <string name="logout_title">Keluar dari akun?</string>
+    <string name="logout_message">Anda perlu masuk kembali untuk mengakses data.</string>
+    <string name="account_email">Akun: %1$s</string>
+
+    <!-- Latihan (placeholder Tahap 1) -->
+    <string name="training_title">Latihan</string>
+    <!-- ===== TAHAP 2 ===== -->
+
+    <!-- Latihan: daftar -->
+    <string name="training_empty_title">Belum ada latihan</string>
+    <string name="training_empty_desc">Catat sesi latihan pertama Anda dengan menekan tombol Tambah.</string>
+    <string name="btn_add_training">Tambah Latihan</string>
+    <string name="add_training_content_desc">Tambah latihan</string>
+    <string name="training_item_meta">%1$s  •  %2$s</string>
+    <string name="training_duration_format">%1$d menit</string>
+    <string name="training_intensity_short">Intensitas %1$d/5</string>
+
+    <!-- Latihan: form -->
+    <string name="training_form_title_add">Tambah Latihan</string>
+    <string name="training_form_title_edit">Edit Latihan</string>
+    <string name="hint_training_title">Judul sesi latihan</string>
+    <string name="hint_training_category">Kategori latihan</string>
+    <string name="hint_training_date">Tanggal (YYYY-MM-DD)</string>
+    <string name="hint_training_duration">Durasi (menit)</string>
+    <string name="label_intensity">Intensitas latihan</string>
+    <string name="training_intensity_value">Intensitas: %1$d/5</string>
+    <string name="hint_training_notes">Catatan evaluasi sesi (opsional)</string>
+    <string name="training_date_picker_title">Pilih tanggal latihan</string>
+    <string name="training_saved_add">Latihan berhasil ditambahkan</string>
+    <string name="training_saved_edit">Perubahan latihan disimpan</string>
+
+    <!-- Latihan: detail -->
+    <string name="training_detail_title">Detail Latihan</string>
+    <string name="training_detail_notes_title">Catatan Evaluasi</string>
+    <string name="training_notes_empty">Belum ada catatan evaluasi untuk sesi ini.</string>
+    <string name="training_delete_title">Hapus latihan?</string>
+    <string name="training_delete_message">Latihan \"%1$s\" (%2$s) akan dihapus permanen.</string>
+    <string name="training_deleted">Latihan dihapus</string>
+    <string name="training_not_found">Data latihan tidak ditemukan.</string>
+    <string name="detail_duration_label">Durasi</string>
+    <string name="detail_intensity_label">Intensitas</string>
+    <string name="detail_date_label">Tanggal</string>
+
+    <!-- Validasi latihan -->
+    <string name="err_title_required">Judul latihan wajib diisi</string>
+    <string name="err_category_required">Pilih salah satu kategori latihan</string>
+    <string name="err_date_required">Tanggal wajib diisi</string>
+    <string name="err_date_format">Format tanggal harus YYYY-MM-DD</string>
+    <string name="err_duration_required">Durasi wajib diisi</string>
+    <string name="err_duration_number">Durasi harus berupa angka bulat</string>
+    <string name="err_duration_range">Durasi harus antara 1 dan 600 menit</string>
+
+    <!-- Pencarian & filter pertandingan -->
+    <string name="search_hint">Cari nama lawan…</string>
+    <string name="filter_tournament">Turnamen</string>
+    <string name="filter_tournament_selected">Turnamen: %1$s</string>
+    <string name="filter_date">Rentang tanggal</string>
+    <string name="filter_date_selected">%1$s s/d %2$s</string>
+    <string name="filter_reset">Reset filter</string>
+    <string name="filter_all_tournaments">Semua turnamen</string>
+    <string name="filter_tournament_dialog_title">Filter turnamen</string>
+    <string name="filter_date_title">Pilih rentang tanggal</string>
+    <string name="filter_no_tournament">Belum ada turnamen untuk difilter.</string>
+    <string name="match_no_results_title">Tidak ada hasil</string>
+    <string name="match_no_results_desc">Tidak ada pertandingan yang cocok dengan pencarian atau filter Anda.</string>
+    <string name="btn_clear_filter">Hapus filter</string>
+
+    <!-- Detail pertandingan -->
+    <string name="match_detail_title">Detail Pertandingan</string>
+    <string name="detail_saves">Penyelamatan</string>
+    <string name="detail_conceded">Kebobolan</string>
+    <string name="detail_shots">Tembakan Tepat Sasaran</string>
+    <string name="detail_save_pct">Save Percentage</string>
+    <string name="detail_clean_sheet">Clean Sheet</string>
+    <string name="answer_yes">Ya</string>
+    <string name="answer_no">Tidak</string>
+    <string name="match_notes_title">Catatan Pertandingan</string>
+    <string name="match_notes_empty">Tidak ada catatan untuk pertandingan ini.</string>
+    <string name="btn_view_history">Riwayat Performa</string>
+    <string name="match_not_found">Data pertandingan tidak ditemukan.</string>
+    <string name="match_deleted">Pertandingan dihapus</string>
+    <string name="match_delete_dialog_message">Pertandingan melawan %1$s (%2$s) akan dihapus permanen.</string>
+
+    <!-- Riwayat performa -->
+    <string name="history_title">Riwayat Performa</string>
+    <string name="metric_save_pct">Save %</string>
+    <string name="metric_saves">Penyelamatan</string>
+    <string name="metric_conceded">Kebobolan</string>
+    <string name="metric_clean_sheets">Clean Sheet</string>
+    <string name="history_chart_title">Tren per pertandingan</string>
+    <string name="history_summary_recent">Rata-rata %1$d laga terakhir: %2$s</string>
+    <string name="history_summary_previous">Laga sebelumnya: %1$s</string>
+    <string name="history_summary_no_compare">Belum ada pembanding, catat lebih banyak pertandingan.</string>
+    <string name="history_summary_clean">Total clean sheet: %1$d dari %2$d pertandingan</string>
+    <string name="history_list_title">Rincian per pertandingan</string>
+    <string name="history_empty">Belum ada pertandingan. Catat pertandingan untuk melihat perkembangan Anda.</string>
+    <string name="history_row_stats">Save %1$s  •  Selamat %2$d  •  Bobol %3$d</string>
+    <string name="history_clean_badge">Clean Sheet</string>
+    <string name="chart_content_desc">Grafik tren %1$s dari %2$d pertandingan</string>
+
+    <!-- Foto profil & izin -->
+    <string name="avatar_content_desc">Foto profil</string>
+    <string name="btn_choose_photo">Pilih Foto</string>
+    <string name="btn_remove_photo">Hapus Foto</string>
+    <string name="photo_hint">Foto baru tersimpan setelah Anda menekan Simpan Profil.</string>
+    <string name="photo_selected">Foto dipilih. Tekan Simpan Profil untuk menyimpannya.</string>
+    <string name="photo_removed">Foto dihapus. Tekan Simpan Profil untuk menyimpan perubahan.</string>
+    <string name="photo_failed">Gagal memproses foto. Coba pilih foto lain.</string>
+    <string name="permission_title">Izin akses foto</string>
+    <string name="permission_rationale">KiperKu memerlukan izin membaca foto agar Anda bisa memilih foto profil dari galeri. Tanpa izin ini aplikasi tetap bisa dipakai dan profil tetap dapat disimpan.</string>
+    <string name="btn_allow">Izinkan</string>
+    <string name="permission_denied">Izin foto ditolak, jadi foto profil tidak diubah. Data profil lainnya tetap bisa disimpan.</string>
+    <string name="permission_denied_permanent">Izin foto ditolak secara permanen. Aktifkan lewat Pengaturan bila ingin memilih foto.</string>
+    <string name="btn_settings">Pengaturan</string>
+    <string name="gallery_unavailable">Tidak ditemukan aplikasi galeri di perangkat ini.</string>
+
+    <!-- ===== TAHAP 3: pesan yang sebelumnya hard-coded di Kotlin ===== -->
+
+    <!-- Error umum (ErrorMapper) -->
+    <string name="err_network">Tidak ada koneksi internet. Periksa jaringan Anda lalu coba lagi.</string>
+    <string name="err_session_expired">Sesi login berakhir. Silakan masuk kembali.</string>
+    <string name="err_weak_password">Password terlalu lemah. Gunakan minimal 6 karakter.</string>
+    <string name="err_user_not_found">Akun dengan email ini tidak ditemukan atau sudah dinonaktifkan.</string>
+    <string name="err_invalid_credentials">Email atau password salah.</string>
+    <string name="err_email_collision">Email sudah terdaftar. Silakan masuk.</string>
+    <string name="err_too_many_requests">Terlalu banyak percobaan. Coba lagi beberapa saat.</string>
+    <string name="err_auth_generic">Autentikasi gagal (%1$s).</string>
+    <string name="err_permission_denied">Akses ditolak. Periksa aturan Firestore dan pastikan Anda sudah login.</string>
+    <string name="err_firestore_generic">Terjadi kesalahan database (%1$s).</string>
+    <string name="err_unknown">Terjadi kesalahan tidak terduga.</string>
+    <string name="msg_offline_queued">Tidak ada koneksi. Perubahan disimpan di perangkat dan akan disinkronkan saat online.</string>
+
+    <!-- Validasi autentikasi -->
+    <string name="auth_email_required">Email tidak boleh kosong</string>
+    <string name="auth_email_invalid">Format email tidak valid</string>
+    <string name="auth_password_required">Password tidak boleh kosong</string>
+    <string name="auth_password_short">Password minimal 6 karakter</string>
+    <string name="auth_confirm_required">Konfirmasi password tidak boleh kosong</string>
+    <string name="auth_confirm_mismatch">Konfirmasi password tidak sama dengan password</string>
+
+    <!-- Validasi profil -->
+    <string name="err_name_required">Nama lengkap tidak boleh kosong</string>
+    <string name="label_height">Tinggi badan</string>
+    <string name="label_weight">Berat badan</string>
+    <string name="unit_cm">cm</string>
+    <string name="unit_kg">kg</string>
+    <string name="err_field_required">%1$s tidak boleh kosong</string>
+    <string name="err_field_number">%1$s harus berupa angka</string>
+    <string name="err_field_positive">%1$s harus lebih dari 0</string>
+    <string name="err_field_range">%1$s tidak wajar (isi antara %2$d–%3$d %4$s)</string>
+    <string name="profile_saved">Profil berhasil disimpan</string>
+
+    <!-- Validasi pertandingan -->
+    <string name="err_opponent_required">Nama lawan wajib diisi</string>
+    <string name="err_tournament_required">Nama turnamen wajib diisi</string>
+    <string name="label_team_score">Skor tim</string>
+    <string name="label_opponent_score">Skor lawan</string>
+    <string name="label_saves">Penyelamatan</string>
+    <string name="label_conceded">Kebobolan</string>
+    <string name="label_shots">Tembakan tepat sasaran</string>
+    <string name="err_count_required">%1$s wajib diisi</string>
+    <string name="err_count_number">%1$s harus berupa angka bulat</string>
+    <string name="err_count_negative">%1$s tidak boleh negatif</string>
+    <string name="err_shots_sum">Penyelamatan (%1$d) + kebobolan (%2$d) = %3$d tidak boleh melebihi tembakan tepat sasaran (%4$d)</string>
+    <string name="match_saved_add">Pertandingan berhasil ditambahkan</string>
+    <string name="match_saved_edit">Perubahan pertandingan disimpan</string>
+    <string name="match_deleted_named">Pertandingan melawan %1$s dihapus</string>
+    <string name="err_delete_failed">Gagal menghapus: %1$s</string>
+
+    <!-- Pengaturan -->
+    <string name="settings_title">Pengaturan</string>
+    <string name="btn_settings_app">Pengaturan Aplikasi</string>
+    <string name="settings_appearance">Tampilan</string>
+    <string name="settings_dark_mode">Mode gelap</string>
+    <string name="settings_dark_mode_desc">Ganti tema terang atau gelap.</string>
+    <string name="settings_reminder_section">Pengingat Latihan</string>
+    <string name="settings_reminder_switch">Pengingat latihan harian</string>
+    <string name="settings_reminder_desc">Notifikasi akan mengingatkan Anda untuk berlatih setiap hari.</string>
+    <string name="settings_reminder_time">Waktu pengingat: %1$s</string>
+    <string name="settings_reminder_time_title">Pilih waktu pengingat</string>
+    <string name="settings_test_notification">Kirim notifikasi uji</string>
+    <string name="reminder_enabled">Pengingat aktif setiap pukul %1$s.</string>
+    <string name="reminder_disabled">Pengingat dimatikan.</string>
+    <string name="notif_permission_denied">Izin notifikasi ditolak, jadi pengingat tidak diaktifkan. Aplikasi tetap bisa dipakai seperti biasa.</string>
+    <string name="notif_permission_denied_permanent">Izin notifikasi ditolak secara permanen. Aktifkan lewat Pengaturan bila ingin memakai pengingat.</string>
+    <string name="notif_test_sent">Notifikasi uji dikirim.</string>
+    <string name="notif_channel_name">Pengingat latihan</string>
+    <string name="notif_channel_desc">Pengingat harian untuk mencatat sesi latihan kiper.</string>
+    <string name="notif_title">Waktunya berlatih!</string>
+    <string name="notif_text">Catat sesi latihan kiper Anda hari ini di KiperKu.</string>
+</resources>

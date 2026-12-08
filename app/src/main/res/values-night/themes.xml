@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mode gelap: ikon status bar terang -->
+    <style name="Theme.KiperKu" parent="Base.Theme.KiperKu">
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
