@@ -1,0 +1,19 @@
+# Gradle / build
+.gradle/
+build/
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing: JANGAN di-commit
+keystore.properties
+*.jks
+*.keystore
+
+# Catatan: google-services.json aman di repo PRIVATE. Bila repo dibuat publik, hapus komentar di bawah:
+app/google-services.json
